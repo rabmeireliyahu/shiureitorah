@@ -694,5 +694,14 @@
       <itunes:duration>00:49:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>הרב אופיר מלכא · שיעור 1-1-2027 (3)</title>
+      <description>הרב אופיר מלכא · שיעור 1-1-2027 (3)</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurei-torah-otzar-hatorah/%D7%94%D7%A8%D7%91%20%D7%90%D7%95%D7%A4%D7%99%D7%A8%20%D7%9E%D7%9C%D7%9B%D7%90%20%C2%B7%20%D7%A9%D7%99%D7%A2%D7%95%D7%A8%201-1-2027%20%283%29.mp3" length="4224037" type="audio/mpeg"/>
+      <guid isPermaLink="false">הרב אופיר מלכא · שיעור 1-1-2027 (3).mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 06:33:53 -0000</pubDate>
+      <itunes:duration>00:04:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
