@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>שיעורי תורה - אוצר התורה</title>
+    <description>שיעורי תורה מרבנים מובילים, בכל יום. אוצר התורה. Torah lessons in Hebrew from leading rabbis, every day. Otzar HaTorah.</description>
+    <link>https://rabmeireliyahu.github.io/shiureitorah</link>
+    <language>he</language>
+    <itunes:author>Otzar HaTorah - אוצר התורה</itunes:author>
+    <itunes:owner><itunes:name>Otzar HaTorah</itunes:name><itunes:email>rabmeireliyahu@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://rabmeireliyahu.github.io/shiureitorah/portada.jpg"/>
+    <itunes:category text="Religion &amp; Spirituality"/>
+    <itunes:explicit>false</itunes:explicit>
+
+  </channel>
+</rss>
